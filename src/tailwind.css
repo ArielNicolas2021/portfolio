@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Work Sans', sans-serif;
+}
+
+.background-image {
+    background-image: url(/pexels-postiglioni-1537979.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
