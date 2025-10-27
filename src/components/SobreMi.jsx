@@ -3,9 +3,9 @@ import { SkillsCard } from "./SkillsCard"
 export const SobreMi = () => {
     return (
         <>
-            <section className="px-5 py-10 bg-gray-950 flex flex-col gap-10 max-w-4xl mx-auto" id="sobreMi">
+            <section className="px-5 py-10 flex flex-col gap-10 max-w-4xl mx-auto">
                 <div className="text-center">
-                    <h2 className="text-2xl font-bold text-white">Sobre mí</h2>
+                    <h2 className="text-2xl font-bold text-white" id="sobreMi">Sobre mí</h2>
                     <p className="text-gray-400">Un breve resumen de mi recorrido como programador.</p>
                 </div>
                 <div className="flex flex-col gap-2">
@@ -14,7 +14,7 @@ export const SobreMi = () => {
                 </div>
                 <div className="flex flex-col gap-2">
                     <h3 className="text-xl font-semibold text-white">Habilidades</h3>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 mt-4">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 mt-4 justify-items-center">
                         <SkillsCard skill="HTML" icon="html5" type="logo" />
                         <SkillsCard skill="CSS" icon="css3" type="logo" />
                         <SkillsCard skill="JavaScript" icon="javascript" type="logo" />
@@ -38,7 +38,7 @@ export const SobreMi = () => {
                             <div className="flex items-start">
                                 <div className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-700">
                                     <div className="h-6 w-6 text-primary flex items-center justify-center">
-                                        <box-icon name='school' type='solid' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
+                                        <box-icon type='solid' name='school' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
                                     </div>
                                 </div>
                                 <div className="ml-16">

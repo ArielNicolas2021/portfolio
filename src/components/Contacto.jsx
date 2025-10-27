@@ -1,59 +1,55 @@
-import { Button } from "@mui/material"
 import { useState } from "react"
+import { Button, TextField } from "@mui/material"
 
 export const Contacto = () => {
   const [formMessage, setFormMessage] = useState("")
   const handleForm = (e) => {
     e.preventDefault()
-    if (!e.target.name.value || !e.target.email.value || !e.target.message.value) {
+    if (e.target[0].value == "" || e.target[1].value == "" || e.target[2].value == "") {
       setFormMessage("Por favor, completa todos los campos antes de enviar el formulario.")
       return
     } else {
       setFormMessage("Gracias por dejar tu mensaje! Me pondré en contacto contigo pronto.")
+      e.target.reset()
     }
   }
 
   return (
-    <div className="max-w-4xl mx-auto flex flex-col gap-10 px-5 py-10 sm:flex-row" id="contacto">
+    <div className="max-w-4xl mx-auto flex flex-col gap-10 px-5 py-10" id="contacto">
       <div className="w-full">
         <div className="space-y-3">
-          <h1 className="text-2xl font-bold">Contacto</h1>
-          <p className="text-gray-400">
-            Siempre estoy abierto a discutir nuevos proyectos, ideas creativas u oportunidades. No dudes en ponerte en contacto.
-          </p>
-        </div>
-        <div className="space-y-4">
-          <h2 className="text-xl font-semibold">Conéctate conmigo</h2>
-          <div className="flex space-x-4">
-            <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="#">
-              <box-icon type='logo' name='github' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-            </a>
-            <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="#">
-              <box-icon type='logo' name='linkedin' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-            </a>
-            <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="#">
-              <box-icon type='logo' name='instagram' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-            </a>
-          </div>
+          <h1 className="text-2xl font-bold text-center">Contacto</h1>
+          <p className="text-gray-400 text-center">Siempre estoy abierto a discutir nuevos proyectos, ideas creativas u oportunidades. No dudes en ponerte en contacto.</p>
         </div>
       </div>
-      <div className="w-full bg-gray-800 p-6 md:p-8 rounded-lg">
+      <div className="w-full">
         <form className="space-y-6" onSubmit={handleForm}>
-          <div>
-            <label className="block text-sm font-medium text-muted-light dark:text-muted-dark mb-2" for="name">Your Name</label>
-            <input className="w-full bg-gray-950 p-2 rounded-lg" id="name" name="name" placeholder="John Doe" type="text" />
+          <div className="flex gap-4">
+            <TextField label="Nombre" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth />
+            <TextField label="Email" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth />
           </div>
           <div>
-            <label className="block text-sm font-medium text-muted-light dark:text-muted-dark mb-2" for="email">Your Email</label>
-            <input className="w-full bg-gray-950 p-2 rounded-lg" id="email" name="email" placeholder="john.doe@example.com" type="email" />
+            <TextField label="Mensaje" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth multiline rows={5} />
           </div>
-          <div>
-            <label className="block text-sm font-medium text-muted-light dark:text-muted-dark mb-2" for="message">Your Message</label>
-            <textarea className="form-textarea w-full bg-gray-950 p-2 rounded-lg" id="message" name="message" placeholder="Let's talk about..." rows="5"></textarea>
+          <div className="flex justify-center">
+            <Button variant="contained" type="submit" sx={{ fontFamily: 'Work Sans' }}>Enviar mensaje</Button>
           </div>
-          <Button variant="contained" color="primary" type="submit" className="w-full">Send Message</Button>
           <p className="text-sm text-gray-400 mt-4">{formMessage}</p>
         </form>
+      </div>
+      <div className="space-y-4 flex flex-col items-center">
+        <p>ariel.nicolas.aguilar@gmail.com</p>
+        <div className="flex space-x-4">
+          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://github.com/ArielNicolas2021" target="_blank" rel="noreferrer">
+            <box-icon type='logo' name='github' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
+          </a>
+          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://www.linkedin.com/in/arielaguilar2021/" target="_blank" rel="noreferrer">
+            <box-icon type='logo' name='linkedin' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
+          </a>
+          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://www.instagram.com/arielaguilar02/" target="_blank" rel="noreferrer">
+            <box-icon type='logo' name='instagram' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
+          </a>
+        </div>
       </div>
     </div>
   )
