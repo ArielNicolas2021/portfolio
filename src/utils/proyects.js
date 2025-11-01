@@ -12,6 +12,7 @@ export const proyects = [
     resultados: "La aplicación logró cumplir con los objetivos planteados, ofreciendo una herramienta funcional y confiable para el control de gastos personales. Gracias a la optimización del backend y la estructura de la base de datos, el sistema mantiene un rendimiento estable incluso con múltiples usuarios activos. Las pruebas con usuarios demostraron una buena experiencia de navegación, destacando la claridad visual y la facilidad para registrar y analizar movimientos financieros. Además, la integración de gráficos y reportes personalizados permitió que los usuarios obtuvieran una visión más completa de su situación económica, fomentando hábitos de ahorro y una gestión más consciente de sus finanzas.",
     repositorio: "https://github.com/ArielNicolas2021/Control-de-gastos-MERN",
     link: "https://control-de-gastos-mern.netlify.app/",
+    imagenes: ["/controldegastos_1.png", "/controldegastos_2.png", "/controldegastos_3.png", "/controldegastos_4.png", "/controldegastos_5.png", "/controldegastos_6.png"]
   },
   {
     id: "convertidordevozatexto",
@@ -26,5 +27,6 @@ export const proyects = [
     resultados: "El resultado final es una aplicación intuitiva, liviana y eficiente, capaz de transcribir la voz con alta precisión y velocidad. Su interfaz simple permite una experiencia de uso accesible para cualquier tipo de usuario, mientras que la implementación basada en tecnologías web modernas asegura compatibilidad con la mayoría de los navegadores actuales. La aplicación demostró ser útil para tareas como dictado, generación de textos rápidos o accesibilidad para personas con dificultades motrices.",
     repositorio: "",
     link: "https://voz-texto.netlify.app/",
+    imagenes: ["/vozTexto.png"]
   }
 ]
