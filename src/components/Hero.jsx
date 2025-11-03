@@ -1,5 +1,9 @@
 import { Button } from '@mui/material';
 
+const handleCV = () => {
+    
+}
+
 export const Hero = () => {
     return (
         <>
@@ -22,7 +26,7 @@ export const Hero = () => {
                             <box-icon type='logo' name='instagram' size='md' className='fill-blue-500 hover:fill-blue-700 transition-colors duration-300'></box-icon>
                         </a>
                     </div>
-                    <Button variant="contained" color="primary" className="mt-6" sx={{fontFamily: 'Work Sans'}}>Descargar CV</Button>
+                    <a href="/cv.pdf" target='_blank' className='font-semibold bg-blue-500 p-4 rounded-md hover:bg-blue-600 duration-300'>Descargar CV</a>
                 </div>
             </section>
         </>
