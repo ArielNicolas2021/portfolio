@@ -1,7 +1,6 @@
 export const proyects = [
   {
     id: "controldegastos",
-    imagen: "/controldegastosdesktop.png",
     stack: "Fullstack",
     titulo: "Control de gastos",
     descripcion: "Sitio web para gestionar y controlar gastos personales.",
@@ -12,11 +11,11 @@ export const proyects = [
     resultados: "La aplicación logró cumplir con los objetivos planteados, ofreciendo una herramienta funcional y confiable para el control de gastos personales. Gracias a la optimización del backend y la estructura de la base de datos, el sistema mantiene un rendimiento estable incluso con múltiples usuarios activos. Las pruebas con usuarios demostraron una buena experiencia de navegación, destacando la claridad visual y la facilidad para registrar y analizar movimientos financieros. Además, la integración de gráficos y reportes personalizados permitió que los usuarios obtuvieran una visión más completa de su situación económica, fomentando hábitos de ahorro y una gestión más consciente de sus finanzas.",
     repositorio: "https://github.com/ArielNicolas2021/Control-de-gastos-MERN",
     link: "https://control-de-gastos-mern.netlify.app/",
-    imagenes: ["/controldegastos_1.png", "/controldegastos_2.png", "/controldegastos_3.png", "/controldegastos_4.png", "/controldegastos_5.png", "/controldegastos_6.png"]
+    imagenes: ["/controldegastos_1.png", "/controldegastos_2.png", "/controldegastos_3.png", "/controldegastos_4.png", "/controldegastos_5.png", "/controldegastos_6.png"],
+    imagenes_mobile: ["/controldegastos_1.png", "/controldegastos_2.png", "/controldegastos_3.png", "/controldegastos_4.png", "/controldegastos_5.png", "/controldegastos_6.png"]
   },
   {
     id: "convertidordevozatexto",
-    imagen: "/vozTexto.png",
     stack: "Frontend",
     titulo : "Convertidor de voz a texto",
     descripcion: "Aplicación web que detecta la voz y la convierte en texto, se puede elegir el idioma para mejorar la conversión",
@@ -27,6 +26,22 @@ export const proyects = [
     resultados: "El resultado final es una aplicación intuitiva, liviana y eficiente, capaz de transcribir la voz con alta precisión y velocidad. Su interfaz simple permite una experiencia de uso accesible para cualquier tipo de usuario, mientras que la implementación basada en tecnologías web modernas asegura compatibilidad con la mayoría de los navegadores actuales. La aplicación demostró ser útil para tareas como dictado, generación de textos rápidos o accesibilidad para personas con dificultades motrices.",
     repositorio: "",
     link: "https://voz-texto.netlify.app/",
-    imagenes: ["/vozTexto.png"]
+    imagenes: ["/vozTexto.png"],
+    imagenes_mobile: ["/vozTexto_mobile.png"]
+  },
+  {
+    id: "prestapyme",
+    stack: "Fullstack",
+    titulo: "PrestaPyme",
+    descripcion: "Plataforma Onboarding de Préstamos para PYMES.",
+    tecnologias: ["React", "Next.js", "Figma", "Typescript", "TailwindCSS", "Express.js", "MySQL"],
+    descripcionDetallada: "Esta plataforma de préstamos para PYMES permite registrarte como usuario, completar tu perfil con los datos necesarios, crear una solicitud rellenando los campos necesarios y observar el estado de tu solicitud. Como operario podés aceptar o rechazar las solicitudes según las políticas que se impongan. Aplicación web responsive, parte del proyecto de No country.",
+    desafios: "Este proyecto fue hecho por un grupo de 10 personas el cual formé parte desarrollando la vista del operador y el diseño en Figma. El desafío más grande fue aprender Next en lo que considero tiempo récord ya que los conceptos que aprendía los implementaba seguidamente en este proyecto. Además contamos con entregas semanales y una entrega final en la semana 4.",
+    soluciones: "Utilizamos una base de datos relacional para enfrentar el problema del manejo robusto de datos, y sobre todo una tabla dinámica que permita guardar archivos, los cuales serían los documentos de las empresa. Utilizamos encriptado de contraseñas y diseños minimalistas para la aplicación. Con Next.js enrutamos correctamente las distintas vistas de manera rápida y efectiva.",
+    resultados: "Creamos una plataforma ideal para bancos o entidades prestamistas que aporta eficiencia y eficacia a la hora de crear solicitudes. También contamos con roles de operador y administrador que se encargar de cambiar el estado de las solicitudes, por lo que el proyecto puede ser rentable y generar empleo según la entidad financiera.",
+    repositorio: "https://github.com/No-Country-simulation/Equipo_15_WebApp",
+    link: "",
+    imagenes: ["/prestapyme_1.png", "/prestapyme_2.png", "/prestapyme_3.png", "/prestapyme_4.png", "/prestapyme_5.png", "/prestapyme_6.png"],
+    imagenes_mobile: ["/prestapyme_1.png", "/prestapyme_2.png", "/prestapyme_3.png", "/prestapyme_4.png", "/prestapyme_5.png", "/prestapyme_6.png"]
   }
 ]

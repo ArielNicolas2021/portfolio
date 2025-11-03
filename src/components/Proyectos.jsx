@@ -44,7 +44,7 @@ export const Proyectos = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
         {filterProyects.map((item) => (
           <div key={item.id} className="flex flex-col gap-2">
-            <img src={item.imagen} alt={item.titulo} className="w-full h-auto rounded-md cursor-pointer hover:scale-105 duration-300" onClick={() => handleImgClick(item.id)} />
+            <img src={item.imagenes[0]} alt={item.titulo} className="w-full h-auto rounded-md cursor-pointer hover:scale-105 duration-300" onClick={() => handleImgClick(item.id)} />
             <span className="text-blue-500">{item.stack}</span>
             <h3 className="text-xl font-semibold text-white">{item.titulo}</h3>
             <p className="text-gray-400">{item.descripcion}</p>
