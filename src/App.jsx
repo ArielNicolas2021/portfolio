@@ -1,5 +1,5 @@
 import 'boxicons'
-import './tailwind.css'
+import './styles/style.css'
 import { Hero } from './components/Hero'
 import { Navbar } from './components/Navbar'
 import { SobreMi } from './components/SobreMi'

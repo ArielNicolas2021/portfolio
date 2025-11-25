@@ -1,13 +1,7 @@
-import { Button } from '@mui/material';
-
-const handleCV = () => {
-    
-}
-
 export const Hero = () => {
     return (
         <>
-            <section id='hero' className="flex flex-col items-center justify-center min-h-screen bg-blue-50 dark:bg-gray-900 background-image">
+            <section id='hero' className="flex flex-col items-center justify-center min-h-screen bg-blue-50 background-image">
                 <div className="w-full max-w-sm mx-auto text-center">
                     <div className="mb-6">
                         <img alt="Ariel Aguilar" className="w-32 h-32 mx-auto rounded-full object-cover" src="/foto.jpeg" />

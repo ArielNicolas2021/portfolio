@@ -40,7 +40,7 @@ export const DetailProyect = () => {
     setActiveImage(true)
   }
   const handleActiveImage = (event) => {
-    event.target.className.includes("shadow") && setActiveImage(false)
+    event.target.className.includes("bg-[#000000cc]") && setActiveImage(false)
   }
 
   return (
@@ -118,7 +118,7 @@ export const DetailProyect = () => {
             </div>
             {
               activeImage &&
-              <div className='shadow fixed top-0 left-0 w-dvw h-dvh flex flex-col justify-center items-center' onClick={handleActiveImage}>
+              <div className='bg-[#000000cc] fixed top-0 left-0 w-dvw h-dvh flex flex-col justify-center items-center' onClick={handleActiveImage}>
                 <div className='flex justify-center items-center'>
                   <div>
                     <box-icon name='chevron-left' size='50px' color='white' className='cursor-pointer' onClick={minusNav} ></box-icon>

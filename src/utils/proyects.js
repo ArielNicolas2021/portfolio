@@ -43,5 +43,20 @@ export const proyects = [
     link: "",
     imagenes: ["/prestapyme_1.png", "/prestapyme_2.png", "/prestapyme_3.png", "/prestapyme_4.png", "/prestapyme_5.png", "/prestapyme_6.png"],
     imagenes_mobile: ["/prestapyme_1.png", "/prestapyme_2.png", "/prestapyme_3.png", "/prestapyme_4.png", "/prestapyme_5.png", "/prestapyme_6.png"]
+  },
+  {
+    id: "micomercio",
+    stack: "Fullstack",
+    titulo: "Mi Comercio Web",
+    descripcion: "Plataforma de gestión de comercio",
+    tecnologias: ["React", "MongoDB", "Express.js", "Node.js", "zod"],
+    descripcionDetallada: "La aplicación está diseñada para gestionar de manera integral una tienda, ofreciendo todas las herramientas necesarias para administrar productos, ventas y facturas desde un solo lugar. Permite cargar, editar y organizar inventario, registrar transacciones en tiempo real y acceder a un historial completo de ventas. Además, incluye funciones para controlar stock, generar reportes y obtener una visión detallada del rendimiento del negocio.",
+    desafios: "El mayor desafío que enfrenté al realizar esta aplicación fue crear el resumen mensual de las ventas que se puede observar en el home, ya que debe analizar cada venta según su fecha, sumarlas y mostrarlas dentro de los charts.",
+    soluciones: "Utilizé la librería de MaterialUI para los charts y funciones en el backend que devuelvan la información necesaria para solucionar el desafío previamente mencionado.",
+    resultados: "Su interfaz intuitiva y su estructura modular facilitan el uso diario, agilizan procesos y mejoran la toma de decisiones, convirtiéndose en una solución eficiente para la gestión comercial.",
+    repositorio: "https://github.com/ArielNicolas2021/Mi-comercio",
+    link: "https://mi-comercio-web.vercel.app/",
+    imagenes: ["/miComercio_1.png", "/miComercio_2.png", "/miComercio_3.png", "/miComercio_4.png", "/miComercio_5.png", "/miComercio_6.png", "/miComercio_7.png", "/miComercio_8.png", "/miComercio_9.png"],
+    imagenes_mobile: ["/miComercio_mobile_1.png", "/miComercio_mobile_2.png", "/miComercio_mobile_3.png", "/miComercio_mobile_4.png", "/miComercio_mobile_5.png", "/miComercio_mobile_6.png", "/miComercio_mobile_7.png", "/miComercio_mobile_8.png", "/miComercio_mobile_9.png"]
   }
 ]
