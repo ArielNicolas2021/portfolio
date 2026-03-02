@@ -1,79 +1,138 @@
-import { SkillsCard } from "./SkillsCard"
-
-export const SobreMi = () => {
+export const SobreMi = ({ dark }) => {
     return (
         <>
-            <section className="px-5 py-10 flex flex-col gap-10 max-w-4xl mx-auto">
+            <section className="px-4 py-8 flex flex-col items-center gap-8 w-full max-w-5xl mx-auto">
                 <div className="text-center">
-                    <h2 className="text-2xl font-bold text-white" id="sobreMi">Sobre mí</h2>
+                    <h2 className="text-2xl font-semibold" id="sobreMi">Sobre mí</h2>
                     <p className="text-gray-400">Un breve resumen de mi recorrido como programador.</p>
                 </div>
-                <div className="flex flex-col gap-2">
-                    <h3 className="text-xl font-semibold text-white">Biografía</h3>
-                    <p className="text-gray-400">Tengo 23 años, estudio la Tecnicatura Universitaria en Programación en la Universidad Nacional de Almirante Brown. Soy un profesional apasionado y dedicado, con una sólida experiencia en desarrollo y diseño de aplicaciones web. A lo largo de los años, he perfeccionado mis habilidades a través de diversos proyectos y experiencias, siempre esforzándome por la excelencia y el aprendizaje continuo. Estoy comprometido a realizar siempre un trabajo de alta calidad y a generar un impacto positivo en la empresa.</p>
-                </div>
-                <div className="flex flex-col gap-2">
-                    <h3 className="text-xl font-semibold text-white">Habilidades</h3>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 mt-4 justify-items-center">
-                        <SkillsCard skill="HTML" icon="html5" type="logo" />
-                        <SkillsCard skill="CSS" icon="css3" type="logo" />
-                        <SkillsCard skill="JavaScript" icon="javascript" type="logo" />
-                        <SkillsCard skill="React" icon="react" type="logo" />
-                        <SkillsCard skill="Tailwind" icon="tailwind-css" type="logo" />
-                        <SkillsCard skill="Node.js" icon="nodejs" type="logo" />
-                        <SkillsCard skill="Express.js" icon="code" type="" />
-                        <SkillsCard skill="MongoDB" icon="mongodb" type="logo" />
-                        <SkillsCard skill="Python" icon="python" type="logo" />
-                        <SkillsCard skill="MySQL" icon="data" type="solid" />
-                        <SkillsCard skill="Flask" icon="flask" type="logo" />
-                        <SkillsCard skill="Git" icon="git" type="logo" />
-                        <SkillsCard skill="GitHub" icon="github" type="logo" />
-                        <SkillsCard skill="Figma" icon="figma" type="logo" />
+                <div className={dark ? "bg-[#ffffff08] border border-gray-800 p-4 rounded-md w-fit flex flex-col gap-4 w-full max-w-4xl" : "bg-neutral-50 border border-gray-300 p-4 rounded-md w-fit flex flex-col gap-4 w-full max-w-4xl"}>
+                    <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
+                        <h3 className="text-xl font-semibold">Información personal</h3>
+                        <div className="grid sm:grid-cols-2 gap-2">
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre</p>
+                                <p>Ariel</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Apellido</p>
+                                <p>Aguilar</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Email</p>
+                                <p>ariel.nicolas.aguilar@gmail.com</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Teléfono</p>
+                                <p>+54 9 11 6232-6948</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Edad</p>
+                                <p>24 años</p>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div className="flex flex-col gap-2">
-                    <h3 className="text-2xl font-bold mb-8 text-center">Estudios</h3>
-                    <div className="relative">
-                        <div className="timeline-item relative pb-8">
-                            <div className="flex items-start">
-                                <div className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-700">
-                                    <div className="h-6 w-6 text-primary flex items-center justify-center">
-                                        <box-icon type='solid' name='school' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-                                    </div>
-                                </div>
-                                <div className="ml-16">
-                                    <h4 className="font-bold text-lg">Tecnicatura Universitaria en Programación - Universidad Nacional Guillermo Brown</h4>
-                                    <p className="text-sm mt-1">2025 - Presente</p>
-                                    <p className="mt-2 text-gray-400">Formación en el desarrollo de software y las bases de la informática, algoritmos, bases de datos y diseño de sistemas. Mi objetivo es seguir creciendo en este camino, aplicando lo aprendido en proyectos reales y preparándome para aportar al mundo tecnológico con soluciones innovadoras.</p>
-                                </div>
+                    <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
+                        <h3 className="text-xl font-semibold">Estudios</h3>
+                        <div className="grid sm:grid-cols-2 gap-2">
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la carrera</p>
+                                <p>Tecnicatura Universitaria en Programación</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la institución</p>
+                                <p>Universidad Nacional de Almirante Brown</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Estado</p>
+                                <p>En curso (2do año)</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de inicio</p>
+                                <p>Mar 2025</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de finalización</p>
+                                <p>Nov 2028</p>
                             </div>
                         </div>
-                        <div className="timeline-item relative pb-8">
-                            <div className="flex items-start">
-                                <div className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-700">
-                                    <div className="h-6 w-6 text-primary flex items-center justify-center">
-                                        <box-icon type='solid' name='graduation' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-                                    </div>
-                                </div>
-                                <div className="ml-16">
-                                    <h4 className="font-bold text-lg">Curso de full stack Python - Codo a Codo</h4>
-                                    <p className="text-sm mt-1">2022 - 2023</p>
-                                    <p className="mt-2 text-gray-400">Diseño y maquetación de páginas web full stack, front con Vue.js y back con Python y Flask.</p>
-                                </div>
+                        <hr className={dark ? "border-gray-800" : "border-gray-300"} />
+                        <div className="grid sm:grid-cols-2 gap-2">
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la carrera</p>
+                                <p>Full Stack Python</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la institución</p>
+                                <p>Codo a Codo</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Estado</p>
+                                <p>Finalizado</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de inicio</p>
+                                <p>Jun 2023</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de finalización</p>
+                                <p>Nov 2023</p>
                             </div>
                         </div>
-                        <div className="timeline-item relative pb-8">
-                            <div className="flex items-start">
-                                <div className="absolute left-0 top-0 flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-700">
-                                    <div className="h-6 w-6 text-primary flex items-center justify-center">
-                                        <box-icon type='solid' name='graduation' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-                                    </div>
-                                </div>
-                                <div className="ml-16">
-                                    <h4 className="font-bold text-lg">Curso de Desarrollo Web con React - Argentina Programa</h4>
-                                    <p className="text-sm mt-1">2021 - 2022</p>
-                                    <p className="mt-2 text-gray-400">Diseño y maquetación de páginas web utilizando React, con un enfoque en la creación de interfaces de usuario interactivas y responsivas.</p>
-                                </div>
+                        <hr className={dark ? "border-gray-800" : "border-gray-300"} />
+                        <div className="grid sm:grid-cols-2 gap-2">
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la carrera</p>
+                                <p>Desarrollo web con React</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Nombre de la institución</p>
+                                <p>Argentina Programa</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Estado</p>
+                                <p>Finalizado</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de inicio</p>
+                                <p>Mar 2022</p>
+                            </div>
+                            <div className="flex flex-col gap-1">
+                                <p className="text-gray-500">Fecha de finalización</p>
+                                <p>Ago 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
+                        <h3 className="text-xl font-semibold">Stack tecnológico</h3>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">Frontend</p>
+                            <div className="flex flex-wrap gap-4">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Javascript</span>
+                                <span>React</span>
+                                <span>TailwindCSS</span>
+                            </div>
+                        </div>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">Backend</p>
+                            <div className="flex flex-wrap gap-4">
+                                <span>NodeJS</span>
+                                <span>ExpressJS</span>
+                                <span>MongoDB</span>
+                                <span>Python</span>
+                                <span>SQL</span>
+                                <span>Flask</span>
+                            </div>
+                        </div>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">Herramientas</p>
+                            <div className="flex flex-wrap gap-4">
+                                <span>Git</span>
+                                <span>Github</span>
+                                <span>Figma</span>
+                                <span>Motion</span>
                             </div>
                         </div>
                     </div>

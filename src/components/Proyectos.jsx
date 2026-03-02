@@ -1,60 +1,73 @@
-import { useState } from "react"
-import { proyects } from "../utils/proyects"
-import { Chip } from "@mui/material"
-import { useNavigate } from "react-router-dom"
+import { Github, Link } from "lucide-react"
 
-export const Proyectos = () => {
-  const [filter, setFilter] = useState("todo")
-  const [filterProyects, setFilterProyects] = useState(proyects)
-  const navigate = useNavigate()
-
-  const todoFilter = () => {
-    setFilter("todo")
-    setFilterProyects(proyects)
-  }
-  const frontendFilter = () => {
-    setFilter("frontend")
-    setFilterProyects(proyects.filter(item => item.stack == "Frontend"))
-  }
-  const backendFilter = () => {
-    setFilter("backend")
-    setFilterProyects(proyects.filter(item => item.stack == "Backend"))
-  }
-  const fullstackFilter = () => {
-    setFilter("fullstack")
-    setFilterProyects(proyects.filter(item => item.stack == "Fullstack"))
-  }
-
-  const handleImgClick = (id) => {
-    navigate(`proyecto/${id}`)
-  }
-
+export const Proyectos = ({ dark }) => {
   return (
-    <section className="px-5 py-10 bg-gray-950 flex flex-col gap-10 max-w-4xl mx-auto">
+    <section className="px-4 py-8 flex flex-col gap-8 max-w-5xl mx-auto">
       <div className="text-center">
-        <h2 className="text-2xl font-bold text-white" id="proyectos">Proyectos</h2>
+        <h2 className="text-2xl font-semibold" id="proyectos">Proyectos</h2>
         <p className="text-gray-400">Aquí hay algunos de mis proyectos destacados.</p>
       </div>
-      <div className="flex gap-4">
-        <Chip color="primary" variant={filter == "todo" ? "filled" : "outlined"} label="Todo" onClick={todoFilter} />
-        <Chip color="primary" variant={filter == "frontend" ? "filled" : "outlined"} label="Frontend" onClick={frontendFilter} />
-        <Chip color="primary" variant={filter == "backend" ? "filled" : "outlined"} label="Backend" onClick={backendFilter} />
-        <Chip color="primary" variant={filter == "fullstack" ? "filled" : "outlined"} label="Fullstack" onClick={fullstackFilter} />
-      </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
-        {filterProyects.map((item) => (
-          <div key={item.id} className="flex flex-col gap-2">
-            <img src={item.imagenes[0]} alt={item.titulo} className="w-full h-auto rounded-md cursor-pointer hover:scale-105 duration-300" onClick={() => handleImgClick(item.id)} />
-            <span className="text-blue-500">{item.stack}</span>
-            <h3 className="text-xl font-semibold text-white">{item.titulo}</h3>
-            <p className="text-gray-400">{item.descripcion}</p>
-            <div className="flex flex-wrap gap-4">
-              {item.tecnologias.map((tec, index) => (
-                <Chip color="primary" variant="outlined" key={index} label={tec} />
-              ))}
+        <div className={dark ? "border border-gray-800 rounded-md flex flex-col" : "border border-gray-300 rounded-md flex flex-col"}>
+          <img src="/mi-comercio.png" alt="Mi comercio web" className="rounded-t-md object-contain" />
+          <div className={dark ? "bg-[#ffffff08] flex flex-col gap-4 p-4 h-full rounded-b-md" : "bg-neutral-50 flex flex-col gap-4 p-4 h-full rounded-b-md"}>
+            <h3 className="text-lg font-medium">Mi comercio web</h3>
+            <p className="text-neutral-500 h-full">Plataforma de gestión de comercio para gestionar de manera integral una tienda.</p>
+            <span className="text-xs text-blue-500">MongoDB - ExpressJS - React - NodeJS</span>
+            <div className="flex justify-between items-center">
+              <a href="/proyecto/micomercio" className="text-sm text-neutral-50 font-medium bg-blue-500 rounded-md px-4 py-2 hover:bg-blue-600 transition duration-300">Ver más</a>
+              <div className="flex gap-4">
+                <a href="https://mi-comercio-web.vercel.app/" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Link /></a>
+                <a href="https://github.com/ArielNicolas2021/Mi-comercio" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Github /></a>
+              </div>
             </div>
           </div>
-        ))}
+        </div>
+        <div className={dark ? "border border-gray-800 rounded-md flex flex-col" : "border border-gray-300 rounded-md flex flex-col"}>
+          <img src="/control-de-gastos.png" alt="Mi comercio web" className="rounded-t-md object-contain" />
+          <div className={dark ? "bg-[#ffffff08] flex flex-col gap-4 p-4 h-full rounded-b-md" : "bg-neutral-50 flex flex-col gap-4 p-4 h-full rounded-b-md"}>
+            <h3 className="text-lg font-medium">Control de gastos</h3>
+            <p className="text-neutral-500 h-full">Sitio web para gestionar y controlar gastos personales.</p>
+            <span className="text-xs text-blue-500">MongoDB - ExpressJS - React - NodeJS</span>
+            <div className="flex justify-between items-center">
+              <a href="#" className="text-sm text-neutral-50 font-medium bg-blue-500 rounded-md px-4 py-2 hover:bg-blue-600 transition duration-300">Ver más</a>
+              <div className="flex gap-4">
+                <a href="https://control-de-gastos-mern.netlify.app/" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Link /></a>
+                <a href="https://github.com/ArielNicolas2021/Control-de-gastos-MERN" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Github /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className={dark ? "border border-gray-800 rounded-md flex flex-col" : "border border-gray-300 rounded-md flex flex-col"}>
+          <img src="/estudio-peralta.png" alt="Mi comercio web" className="rounded-t-md object-contain" />
+          <div className={dark ? "bg-[#ffffff08] flex flex-col gap-4 p-4 h-full rounded-b-md" : "bg-neutral-50 flex flex-col gap-4 p-4 h-full rounded-b-md"}>
+            <h3 className="text-lg font-medium">Estudio Peralta</h3>
+            <p className="text-neutral-500 h-full">Página web de un estudio jurídico para un abogado recién egresado.</p>
+            <span className="text-xs text-blue-500">React - Motion</span>
+            <div className="flex justify-between items-center">
+              <a href="#" className="text-sm text-neutral-50 font-medium bg-blue-500 rounded-md px-4 py-2 hover:bg-blue-600 transition duration-300">Ver más</a>
+              <div className="flex gap-4">
+                <a href="https://estudioperalta.netlify.app/" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Link /></a>
+                <a href="#" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Github /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className={dark ? "border border-gray-800 rounded-md flex flex-col" : "border border-gray-300 rounded-md flex flex-col"}>
+          <img src="/punto-penal.png" alt="Mi comercio web" className="rounded-t-md object-contain" />
+          <div className={dark ? "bg-[#ffffff08] flex flex-col gap-4 p-4 h-full rounded-b-md" : "bg-neutral-50 flex flex-col gap-4 p-4 h-full rounded-b-md"}>
+            <h3 className="text-lg font-medium">Punto Penal</h3>
+            <p className="text-neutral-500 h-full">Sitio web para un complejo deportivo que alquila canchas de fútbol.</p>
+            <span className="text-xs text-blue-500">HTML - CSS - Javascript</span>
+            <div className="flex justify-between items-center">
+              <a href="#" className="text-sm text-neutral-50 font-medium bg-blue-500 rounded-md px-4 py-2 hover:bg-blue-600 transition duration-300">Ver más</a>
+              <div className="flex gap-4">
+                <a href="https://arielnicolas2021.github.io/PuntoPenal/" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Link /></a>
+                <a href="https://github.com/ArielNicolas2021/PuntoPenal" target="_blank" className={dark ? "border border-gray-800 p-2 rounded-full" : "border border-gray-200 p-2 rounded-full text-gray-700"}><Github /></a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   )

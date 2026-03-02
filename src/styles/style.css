@@ -1,38 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
 body {
-  font-family: 'Work Sans', sans-serif;
-}
-
-.background-image {
-  background-image: url(/pexels-postiglioni-1537979.jpg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.menu {
-  position: absolute;
-  top: 76px;
-  width: 100%;
-  height: 0;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  transition: height .3s ease, padding .3s ease;
-}
-
-.menu.active {
-  height: 136px;
-  padding: 1rem 0;
-}
-
-@media(min-width: 40rem){
-    .menu {
-      position: static;
-      width: auto;
-      height: auto;
-      flex-direction: row;
-    }
+  font-family: 'Outfit', sans-serif;
 }

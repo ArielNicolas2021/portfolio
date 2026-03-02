@@ -1,56 +1,57 @@
-import { useState } from "react"
-import { Button, TextField } from "@mui/material"
+import { Github, Instagram, Linkedin } from "lucide-react";
+import { useState } from "react";
 
-export const Contacto = () => {
-  const [formMessage, setFormMessage] = useState("")
-  const handleForm = (e) => {
-    e.preventDefault()
-    if (e.target[0].value == "" || e.target[1].value == "" || e.target[2].value == "") {
-      setFormMessage("Por favor, completa todos los campos antes de enviar el formulario.")
-      return
-    } else {
-      setFormMessage("Gracias por dejar tu mensaje! Me pondré en contacto contigo pronto.")
-      e.target.reset()
-    }
+export const Contacto = ({ dark }) => {
+  const [messageSent, setMessageSent] = useState("")
+  const handleMail = (event) => {
+    event.preventDefault();
+    event.target.reset();
+    setMessageSent("Tu mensaje fue enviado. Gracias!");
   }
 
   return (
-    <div className="max-w-4xl mx-auto flex flex-col gap-10 px-5 py-10" id="contacto">
-      <div className="w-full">
-        <div className="space-y-3">
-          <h1 className="text-2xl font-bold text-center">Contacto</h1>
-          <p className="text-gray-400 text-center">Siempre estoy abierto a discutir nuevos proyectos, ideas creativas u oportunidades. No dudes en ponerte en contacto.</p>
-        </div>
+    <section className="px-5 py-10 flex flex-col gap-10 max-w-xl mx-auto" id="contacto">
+      <div className="text-center">
+        <h2 className="text-2xl font-semibold" id="servicios">Contacto</h2>
       </div>
-      <div className="w-full">
-        <form className="space-y-6" onSubmit={handleForm}>
-          <div className="flex gap-4">
-            <TextField label="Nombre" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth />
-            <TextField label="Email" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth />
+      <div className={dark ? "bg-[#ffffff08] p-4 border border-gray-800 rounded-md" : "bg-neutral-50 p-4 border border-gray-300 rounded-md"}>
+        <form className="flex flex-col gap-4" onSubmit={handleMail}>
+          <h3 className="text-xl font-semibold">Formulario de contacto</h3>
+          <p className="text-neutral-500">Si necesitas contactarte conmigo, podés dejarme un mensaje y lo voy a recibir en mi correo electrónico.</p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <div className="w-full flex flex-col gap-2">
+              <label htmlFor="nombre">Nombre</label>
+              <input type="text" name="nombre" id="nombre" placeholder="Ingrese su nombre" className="text-sm p-4 border border-gray-200 rounded-sm placeholder:text-neutral-500" required />
+            </div>
+            <div className="w-full flex flex-col gap-2">
+              <label htmlFor="apellido">Apellido</label>
+              <input type="text" name="apellido" id="apellido" placeholder="Ingrese su apellido" className="text-sm p-4 border border-gray-200 rounded-sm placeholder:text-neutral-500" required />
+            </div>
           </div>
-          <div>
-            <TextField label="Mensaje" variant="outlined" sx={{bgcolor: '#dbeafe', borderRadius: '.5rem'}} fullWidth multiline rows={5} />
+          <div className="w-full flex flex-col gap-2">
+            <label htmlFor="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Ingrese su email" className="text-sm p-4 border border-gray-200 rounded-sm placeholder:text-neutral-500" required />
           </div>
-          <div className="flex justify-center">
-            <Button variant="contained" type="submit" sx={{ fontFamily: 'Work Sans' }}>Enviar mensaje</Button>
+          <div className="w-full flex flex-col gap-2">
+            <label htmlFor="Asunto">Asunto</label>
+            <input type="text" name="asunto" id="asunto" placeholder="Ingrese el asunto" className="text-sm p-4 border border-gray-200 rounded-sm placeholder:text-neutral-500" required />
           </div>
-          <p className="text-sm text-gray-400 mt-4">{formMessage}</p>
+          <div className="w-full flex flex-col gap-2">
+            <label htmlFor="nombre">Mensaje</label>
+            <textarea name="mensaje" id="mensaje" placeholder="Ingrese el mensaje" className="text-sm p-4 border border-gray-200 rounded-sm placeholder:text-neutral-500" required></textarea>
+          </div>
+          <button type="submit" className="text-sm font-bold bg-blue-500 text-neutral-50 p-4 rounded-md hover:bg-blue-600 transition duration-300 cursor-pointer">Enviar mensaje</button>
+          <p>{messageSent}</p>
         </form>
       </div>
-      <div className="space-y-4 flex flex-col items-center">
-        <p>ariel.nicolas.aguilar@gmail.com</p>
-        <div className="flex space-x-4">
-          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://github.com/ArielNicolas2021" target="_blank" rel="noreferrer">
-            <box-icon type='logo' name='github' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-          </a>
-          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://www.linkedin.com/in/arielaguilar2021/" target="_blank" rel="noreferrer">
-            <box-icon type='logo' name='linkedin' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-          </a>
-          <a className="bg-gray-800 hover:bg-gray-900 transition-colors duration-300 flex items-center justify-center w-12 h-12 rounded-full" href="https://www.instagram.com/arielaguilar02/" target="_blank" rel="noreferrer">
-            <box-icon type='logo' name='instagram' className="fill-blue-500 hover:fill-blue-700 transition-colors duration-300"></box-icon>
-          </a>
+      <div className="flex flex-col items-center gap-4">
+        <p className="text-center">Tambien podés contactarme en mis redes sociales.</p>
+        <div className="flex gap-4">
+          <div className={dark ? "p-4 rounded-full border border-gray-800 bg-[#ffffff08]" : "p-4 rounded-full border border-gray-300 bg-neutral-50"}><a href="https://www.linkedin.com/in/arielaguilar2021/" target="_blank"><Linkedin /></a></div>
+          <div className={dark ? "p-4 rounded-full border border-gray-800 bg-[#ffffff08]" : "p-4 rounded-full border border-gray-300 bg-neutral-50"}><a href="https://www.instagram.com/arielaguilar02/" target="_blank"><Instagram /></a></div>
+          <div className={dark ? "p-4 rounded-full border border-gray-800 bg-[#ffffff08]" : "p-4 rounded-full border border-gray-300 bg-neutral-50"}><a href="https://github.com/ArielNicolas2021/" target="_blank"><Github /></a></div>
         </div>
       </div>
-    </div>
+    </section>
   )
 }
