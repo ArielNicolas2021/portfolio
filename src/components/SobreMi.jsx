@@ -1,13 +1,25 @@
+import { motion } from "motion/react";
+
 export const SobreMi = ({ dark }) => {
     return (
         <>
             <section className="px-4 py-8 flex flex-col items-center gap-8 w-full max-w-5xl mx-auto">
-                <div className="text-center">
+                <motion.div
+                    initial={{ opacity: 0, y: '1rem' }}
+                    whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                    viewport={{ once: true }}
+                    className="text-center"
+                >
                     <h2 className="text-2xl font-semibold" id="sobreMi">Sobre mí</h2>
                     <p className="text-gray-400">Un breve resumen de mi recorrido como programador.</p>
-                </div>
+                </motion.div>
                 <div className={dark ? "bg-[#ffffff08] border border-gray-800 p-4 rounded-md w-fit flex flex-col gap-4 w-full max-w-4xl" : "bg-neutral-50 border border-gray-300 p-4 rounded-md w-fit flex flex-col gap-4 w-full max-w-4xl"}>
-                    <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
+                    <motion.div
+                        initial={{ opacity: 0, y: '1rem' }}
+                        whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                        viewport={{ once: true }}
+                        className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}
+                    >
                         <h3 className="text-xl font-semibold">Información personal</h3>
                         <div className="grid sm:grid-cols-2 gap-2">
                             <div className="flex flex-col gap-1">
@@ -31,10 +43,22 @@ export const SobreMi = ({ dark }) => {
                                 <p>24 años</p>
                             </div>
                         </div>
-                    </div>
+                    </motion.div>
                     <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
-                        <h3 className="text-xl font-semibold">Estudios</h3>
-                        <div className="grid sm:grid-cols-2 gap-2">
+                        <motion.h3
+                            initial={{ opacity: 0, y: '1rem' }}
+                            whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                            viewport={{ once: true }}
+                            className="text-xl font-semibold"
+                        >
+                            Estudios
+                        </motion.h3>
+                        <motion.div
+                            initial={{ opacity: 0, y: '1rem' }}
+                            whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                            viewport={{ once: true }}
+                            className="grid sm:grid-cols-2 gap-2"
+                        >
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Nombre de la carrera</p>
                                 <p>Tecnicatura Universitaria en Programación</p>
@@ -53,34 +77,44 @@ export const SobreMi = ({ dark }) => {
                             </div>
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Fecha de finalización</p>
-                                <p>Nov 2028</p>
+                                <p>Nov 2027</p>
                             </div>
-                        </div>
+                        </motion.div>
                         <hr className={dark ? "border-gray-800" : "border-gray-300"} />
-                        <div className="grid sm:grid-cols-2 gap-2">
+                        <motion.div
+                            initial={{ opacity: 0, y: '1rem' }}
+                            whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                            viewport={{ once: true }}
+                            className="grid sm:grid-cols-2 gap-2"
+                        >
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Nombre de la carrera</p>
-                                <p>Full Stack Python</p>
+                                <p>Curso de Java Spring Boot</p>
                             </div>
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Nombre de la institución</p>
-                                <p>Codo a Codo</p>
+                                <p>Talento Tech</p>
                             </div>
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Estado</p>
-                                <p>Finalizado</p>
+                                <p>En curso</p>
                             </div>
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Fecha de inicio</p>
-                                <p>Jun 2023</p>
+                                <p>Mar 2026</p>
                             </div>
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Fecha de finalización</p>
-                                <p>Nov 2023</p>
+                                <p>Ago 2026</p>
                             </div>
-                        </div>
+                        </motion.div>
                         <hr className={dark ? "border-gray-800" : "border-gray-300"} />
-                        <div className="grid sm:grid-cols-2 gap-2">
+                        <motion.div
+                            initial={{ opacity: 0, y: '1rem' }}
+                            whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                            viewport={{ once: true }}
+                            className="grid sm:grid-cols-2 gap-2"
+                        >
                             <div className="flex flex-col gap-1">
                                 <p className="text-gray-500">Nombre de la carrera</p>
                                 <p>Desarrollo web con React</p>
@@ -101,29 +135,38 @@ export const SobreMi = ({ dark }) => {
                                 <p className="text-gray-500">Fecha de finalización</p>
                                 <p>Ago 2022</p>
                             </div>
-                        </div>
+                        </motion.div>
                     </div>
-                    <div className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}>
+                    <motion.div
+                        initial={{ opacity: 0, y: '1rem' }}
+                        whileInView={{ opacity: 1, y: '0', transition: { duration: 1 } }}
+                        viewport={{ once: true }}
+                        className={dark ? "border border-gray-800 p-4 rounded-md flex flex-col gap-4" : "border border-gray-300 p-4 rounded-md flex flex-col gap-4"}
+                    >
                         <h3 className="text-xl font-semibold">Stack tecnológico</h3>
-                        <div className="flex flex-col gap-1">
-                            <p className="text-gray-500">Frontend</p>
-                            <div className="flex flex-wrap gap-4">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>Javascript</span>
-                                <span>React</span>
-                                <span>TailwindCSS</span>
-                            </div>
-                        </div>
                         <div className="flex flex-col gap-1">
                             <p className="text-gray-500">Backend</p>
                             <div className="flex flex-wrap gap-4">
-                                <span>NodeJS</span>
-                                <span>ExpressJS</span>
-                                <span>MongoDB</span>
-                                <span>Python</span>
-                                <span>SQL</span>
+                                <span>Java</span>
+                                <span>SpringBoot</span>
+                                <span>Spring Data JPA</span>
+                                <span>Hibernate</span>
+                                <span>Maven</span>
                                 <span>Flask</span>
+                            </div>
+                        </div>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">Bases de datos</p>
+                            <div className="flex flex-warp gap-4">
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">Frontend</p>
+                            <div className="flex flex-wrap gap-4">
+                                <span>React</span>
+                                <span>TailwindCSS</span>
+                                <span>Motion</span>
                             </div>
                         </div>
                         <div className="flex flex-col gap-1">
@@ -131,11 +174,15 @@ export const SobreMi = ({ dark }) => {
                             <div className="flex flex-wrap gap-4">
                                 <span>Git</span>
                                 <span>Github</span>
-                                <span>Figma</span>
-                                <span>Motion</span>
                             </div>
                         </div>
-                    </div>
+                        <div className="flex flex-col gap-1">
+                            <p className="text-gray-500">IA</p>
+                            <div className="flex flex-wrap gap-4">
+                                <span>Claude Code</span>
+                            </div>
+                        </div>
+                    </motion.div>
                 </div>
             </section>
         </>

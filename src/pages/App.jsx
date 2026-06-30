@@ -10,7 +10,7 @@ import { Footer } from '../components/Footer';
 import { Servicios } from '../components/Servicios';
 
 export const App = () => {
-	const [dark, setDark] = useState(false);
+	const [dark, setDark] = useState(true);
 
 	return (
 		<>
