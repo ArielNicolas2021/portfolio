@@ -1,5 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Anton&family=Oswald:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
 
-body {
-  font-family: 'Outfit', sans-serif;
+@theme {
+  --color-bg-primary: #0a0a0a;
+  --color-bg-surface: #141414;
+  --color-border-subtle: #262626;
+  
+  --color-accent-primary: #9e1b18;
+  --color-accent-bright: #c82822;
+  --color-accent-dark: #4a0d0c;
+  
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #9ca3af;
+  --color-text-muted: #525252;
+
+  --font-display: "Anton", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-script: "Alex Brush", cursive;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Degradado vertical para la tipografía gigante de fondo */
+.text-portfolio-gradient {
+  background: linear-gradient(180deg, #9e1b18 15%, #4a0d0c 70%, #0a0a0a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

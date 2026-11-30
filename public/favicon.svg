@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C82822" />
+      <stop offset="100%" stop-color="#9E1B18" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo Negro Profundo con borde sutil -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0A0A0A" stroke="#262626" stroke-width="2" />
+
+  <!-- Monograma Geométrico Condensado "AA" -->
+  <!-- Primera "A" (Blanco Hueso) -->
+  <path d="M13 48L20.5 16H27.5L35 48H28.8L27.4 41.2H20.6L19.2 48H13ZM21.7 36H26.3L24 24.5L21.7 36Z" fill="#F5F5F5" />
+  
+  <!-- Segunda "A" (Degradado Rojo Carmesí) -->
+  <path d="M31 48L38.5 16H45.5L53 48H46.8L45.4 41.2H38.6L37.2 48H31ZM39.7 36H44.3L42 24.5L39.7 36Z" fill="url(#crimsonGrad)" />
+
+  <!-- Estrella de 4 puntas (Acento característico del portfolio) -->
+  <path d="M51 9L52.2 13.8L57 15L52.2 16.2L51 21L49.8 16.2L45 15L49.8 13.8L51 9Z" fill="#C82822" />
+</svg>

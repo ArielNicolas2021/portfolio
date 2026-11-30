@@ -1,11 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { RoutesProvider } from './routes/RoutesProvider.jsx'
-import './tailwind.css'
 import './styles/style.css'
+import { HomePage } from './pages/HomePage.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RoutesProvider />
+    <HomePage />
   </StrictMode>
 )
